@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g
+    fill="none"
+    stroke="#000"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <!-- Голова -->
+    <circle cx="32" cy="19" r="10"/>
+
+    <!-- Плечи и тело -->
+    <path d="M12 54 C12 42 21 35 32 35 C43 35 52 42 52 54"/>
+  </g>
+</svg>
